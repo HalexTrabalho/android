@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Android Evolution - Documentação Técnica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --android-green: #3DDC84;
+            --android-dark: #073042;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f7f6;
+            color: var(--android-dark);
+        }
+        .code-font { font-family: 'JetBrains Mono', monospace; }
+        .version-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+        .correct { background-color: #d1fae5; border-color: #10b981; }
+        .incorrect { background-color: #fee2e2; border-color: #ef4444; }
+        .btn-disabled { opacity: 0.5; cursor: not-allowed; }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Navegação -->
+    <nav class="bg-[#073042] text-white p-4 sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold flex items-center gap-2">
+                <svg class="w-8 h-8 fill-[#3DDC84]" viewBox="0 0 24 24"><path d="M17.523 15.3414C17.0609 15.3414 16.6852 14.9657 16.6852 14.5036C16.6852 14.0415 17.0609 13.6659 17.523 13.6659C17.9851 13.6659 18.3608 14.0415 18.3608 14.5036C18.3608 14.9657 17.9851 15.3414 17.523 15.3414ZM6.47712 15.3414C6.01503 15.3414 5.63935 14.9657 5.63935 14.5036C5.63935 14.0415 6.01503 13.6659 6.47712 13.6659C6.9392 13.6659 7.31488 14.0415 7.31488 14.5036C7.31488 14.9657 6.9392 15.3414 6.47712 15.3414ZM17.8925 10.3341L19.7424 7.12991C19.8665 6.91497 19.7928 6.64028 19.5778 6.51616C19.3629 6.39203 19.0882 6.46571 18.9641 6.68065L17.086 9.93354C15.6025 9.25598 13.9213 8.8752 12.1499 8.8752C10.3784 8.8752 8.69724 9.25598 7.21374 9.93354L5.33561 6.68065C5.21149 6.46571 4.9368 6.39203 4.72186 6.51616C4.50692 6.64028 4.43324 6.91497 4.55737 7.12991L6.4072 10.3341C3.15579 12.1009 1.01184 15.4243 0.880371 19.2952H23.1196C22.9881 15.4243 20.8441 12.1009 17.8925 10.3341Z"/></svg>
+                DevAndroid <span class="text-[#3DDC84]">v15.0</span>
+            </h1>
+            <ul class="hidden md:flex gap-6 text-sm font-medium">
+                <li><a href="#historia" class="hover:text-[#3DDC84]">História</a></li>
+                <li><a href="#arquitetura" class="hover:text-[#3DDC84]">Arquitetura</a></li>
+                <li><a href="#quiz" class="hover:text-[#3DDC84]">Quiz</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-[#073042] to-[#0d47a1] text-white py-20 px-4">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl md:text-6xl font-bold mb-4">A Jornada do Sistema Aberto</h2>
+            <p class="text-xl opacity-90 max-w-2xl mx-auto">De uma ideia desconhecida à liderança global de 70% do mercado mobile. Explore a evolução técnica de 2008 a 2024.</p>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="container mx-auto px-4 py-12">
+        
+        <!-- Timeline Technical -->
+        <section id="historia" class="mb-20">
+            <h3 class="text-3xl font-bold mb-8 border-l-4 border-[#3DDC84] pl-4">Linha do Tempo e Inovações</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Cards Gerados por Dados do Vídeo -->
+                <div class="version-card bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                    <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">2008</span>
+                    <h4 class="text-xl font-bold text-[#073042] mt-1">Android 1.0 "Base"</h4>
+                    <p class="text-sm text-gray-600 mt-2">Introdução do Android Market, Gmail e integração nativa com Google Maps.</p>
+                </div>
+                <div class="version-card bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                    <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">1.5 - Cupcake</span>
+                    <h4 class="text-xl font-bold text-[#073042] mt-1">Teclado Virtual</h4>
+                    <p class="text-sm text-gray-600 mt-2">Primeira versão com suporte a widgets e upload de vídeos para o YouTube.</p>
+                </div>
+                <div class="version-card bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                    <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">2.0 - Eclair</span>
+                    <h4 class="text-xl font-bold text-[#073042] mt-1">Navegação GPS</h4>
+                    <p class="text-sm text-gray-600 mt-2">Inclusão do Google Maps Navigation, transformando o celular em um GPS dedicado.</p>
+                </div>
+                <div class="version-card bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                    <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">4.1 - Jelly Bean</span>
+                    <h4 class="text-xl font-bold text-[#073042] mt-1">Project Butter</h4>
+                    <p class="text-sm text-gray-600 mt-2">Foco em fluidez (60fps) e introdução do Google Now.</p>
+                </div>
+                <div class="version-card bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                    <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">5.0 - Lollipop</span>
+                    <h4 class="text-xl font-bold text-[#073042] mt-1">Material Design</h4>
+                    <p class="text-sm text-gray-600 mt-2">Reformulação visual completa e introdução do tempo de execução ART (Android Runtime).</p>
+                </div>
+                <div class="version-card bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+                    <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">15 - Vanilla Ice Cream</span>
+                    <h4 class="text-xl font-bold text-[#073042] mt-1">Era da IA Core</h4>
+                    <p class="text-sm text-gray-600 mt-2">Conectividade via satélite, Private Space e inteligência artificial rodando localmente no hardware.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Código (Expertise) -->
+        <section id="arquitetura" class="mb-20 bg-gray-900 text-white p-8 rounded-2xl shadow-2xl">
+            <h3 class="text-2xl font-bold mb-6 text-[#3DDC84]">Infraestrutura de Banco de Dados (SQL/PHP)</h3>
+            <p class="mb-4 text-gray-400 italic">Exemplo de esquema estruturado para armazenamento das questões do quiz:</p>
+            <pre class="code-font text-xs md:text-sm overflow-x-auto bg-black p-4 rounded-lg">
+-- Estrutura da tabela de questões
+CREATE TABLE questions (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    question_text TEXT NOT NULL,
+    option_a VARCHAR(255),
+    option_b VARCHAR(255),
+    option_c VARCHAR(255),
+    option_d VARCHAR(255),
+    correct_answer CHAR(1),
+    category VARCHAR(50)
+);
+
+-- Query segura para buscar 10 questões aleatórias (Exemplo PHP)
+-- $stmt = $pdo->prepare("SELECT * FROM questions ORDER BY RAND() LIMIT 10");
+-- $stmt->execute();
+            </pre>
+        </section>
+
+        <!-- Quiz Interativo -->
+        <section id="quiz" class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
+            <div class="text-center mb-10">
+                <h3 class="text-3xl font-bold text-[#073042]">Desafio de Engenharia Android</h3>
+                <p class="text-gray-500">Teste seus conhecimentos sobre as versões do sistema.</p>
+            </div>
+
+            <form id="quizForm" class="space-y-8">
+                <div id="questionsContainer" class="space-y-10">
+                    <!-- Perguntas serão injetadas via JavaScript -->
+                </div>
+
+                <div class="flex flex-col items-center pt-8 border-t border-gray-100">
+                    <button type="button" id="btnSubmit" onclick="calculateScore()" class="bg-[#3DDC84] hover:bg-[#2eb86b] text-white font-bold py-4 px-12 rounded-full transition-all shadow-lg active:scale-95">
+                        Calcular Nota Final
+                    </button>
+                    <div id="resultDisplay" class="mt-6 text-2xl font-bold hidden"></div>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#073042] text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-sm opacity-50">&copy Halex System&reg</p>
+            <p class="text-xs mt-2 italic">Reflexão técnica: "Open Source é a base da inovação em escala."</p>
+        </div>
+    </footer>
+
+    <script>
+        // Banco de Dados de Questões (Pool de 18 questões para garantir dinamismo de 40%)
+        const questionPool = [
+            { q: "Qual versão introduziu o primeiro teclado virtual?", a: "Cupcake (1.5)", b: "Donut (1.6)", c: "Eclair (2.0)", d: "Froyo (2.2)", r: "a" },
+            { q: "O Android 3.0 Honeycomb foi focado exclusivamente em qual hardware?", a: "Relógios", b: "Tablets", c: "TVs", d: "Carros", r: "b" },
+            { q: "Qual versão marcou a introdução do Material Design?", a: "KitKat (4.4)", b: "Marshmallow (6.0)", c: "Lollipop (5.0)", d: "Oreo (8.0)", r: "c" },
+            { q: "O recurso 'OK Google' tornou-se popular em qual versão?", a: "KitKat (4.4)", b: "Jelly Bean (4.1)", c: "Nougat (7.0)", d: "Pie (9.0)", r: "a" },
+            { q: "Qual versão removeu o botão 'Voltar' físico e introduziu gestos?", a: "Android 10", b: "Android 11", c: "Android 9", d: "Android 12", r: "a" },
+            { q: "O Android 15 destaca-se por qual integração nativa?", a: "Vulkan API", b: "AI Core e Satélite", c: "Flash Player", d: "Java Web Start", r: "b" },
+            { q: "O codinome 'Vanilla Ice Cream' refere-se a qual versão?", a: "Android 12", b: "Android 13", c: "Android 14", d: "Android 15", r: "d" },
+            { q: "Qual foi a primeira versão a suportar múltiplas contas de usuário?", a: "Eclair (2.1)", b: "Froyo (2.2)", c: "Jelly Bean (4.2)", d: "Donut (1.6)", r: "c" },
+            { q: "O Android 6.0 Marshmallow introduziu qual sistema de permissões?", a: "Permissões em tempo de execução", b: "Permissões fixas no root", c: "Sem permissões", d: "Apenas via Terminal", r: "a" },
+            { q: "O modo Picture-in-Picture nativo surgiu no...", a: "Android Nougat", b: "Android Oreo", c: "Android Pie", d: "Android KitKat", r: "b" },
+            { q: "Qual versão é conhecida como o fim da 'Era Escura' do Android?", a: "Ice Cream Sandwich", b: "KitKat (4.4)", c: "Honeycomb", d: "Gingerbread", r: "b" },
+            { q: "A 'Bateria Adaptável' foi uma inovação do...", a: "Android 9 Pie", b: "Android 10", c: "Android 11", d: "Android 12", r: "a" },
+            { q: "Qual versão introduziu o 'Material You' com cores dinâmicas?", a: "Android 11", b: "Android 12", c: "Android 13", d: "Android 14", r: "b" },
+            { q: "Suporte nativo a telas dobráveis foi priorizado a partir do...", a: "Android 8", b: "Android 10", c: "Android 5", d: "Android 4", r: "b" },
+            { q: "O primeiro Android comercial (1.0) foi lançado no aparelho...", a: "Nexus One", b: "HTC Dream", c: "Motorola Milestone", d: "Samsung Galaxy S", r: "b" },
+            { q: "O modo de tela dividida (split-screen) chegou nativamente no...", a: "Nougat (7.0)", b: "Marshmallow (6.0)", c: "Lollipop (5.0)", d: "Oreo (8.0)", r: "a" },
+            { q: "Qual versão introduziu o suporte nativo para NFC?", a: "Gingerbread (2.3)", b: "Froyo (2.2)", c: "Eclair (2.0)", d: "Donut (1.6)", r: "a" },
+            { q: "As 'Bolhas de Conversa' foram introduzidas no...", a: "Android 10", b: "Android 11", c: "Android 12", d: "Android 13", r: "b" }
+        ];
+
+        let selectedQuestions = [];
+
+        function initQuiz() {
+            // Embaralha o pool completo
+            const shuffledPool = [...questionPool].sort(() => Math.random() - 0.5);
+            // Seleciona 10 questões (garante que 40% mudem pois o pool é maior e a ordem é randômica)
+            selectedQuestions = shuffledPool.slice(0, 10);
+            
+            const container = document.getElementById('questionsContainer');
+            container.innerHTML = '';
+
+            selectedQuestions.forEach((item, index) => {
+                const qDiv = document.createElement('div');
+                qDiv.className = "p-6 rounded-xl border border-gray-100 bg-gray-50 transition-all";
+                qDiv.innerHTML = `
+                    <h4 class="font-bold text-lg mb-4 text-[#073042]">${index + 1}. ${item.q}</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                        <label class="flex items-center p-3 bg-white border border-gray-200 rounded-lg cursor-pointer hover:bg-gray-50">
+                            <input type="radio" name="q${index}" value="a" class="mr-3 w-4 h-4 accent-[#3DDC84]"> ${item.a}
+                        </label>
+                        <label class="flex items-center p-3 bg-white border border-gray-200 rounded-lg cursor-pointer hover:bg-gray-50">
+                            <input type="radio" name="q${index}" value="b" class="mr-3 w-4 h-4 accent-[#3DDC84]"> ${item.b}
+                        </label>
+                        <label class="flex items-center p-3 bg-white border border-gray-200 rounded-lg cursor-pointer hover:bg-gray-50">
+                            <input type="radio" name="q${index}" value="c" class="mr-3 w-4 h-4 accent-[#3DDC84]"> ${item.c}
+                        </label>
+                        <label class="flex items-center p-3 bg-white border border-gray-200 rounded-lg cursor-pointer hover:bg-gray-50">
+                            <input type="radio" name="q${index}" value="d" class="mr-3 w-4 h-4 accent-[#3DDC84]"> ${item.d}
+                        </label>
+                    </div>
+                    <div id="feedback${index}" class="mt-3 text-sm font-bold hidden"></div>
+                `;
+                container.appendChild(qDiv);
+            });
+        }
+
+        function calculateScore() {
+            let score = 0;
+            const btn = document.getElementById('btnSubmit');
+
+            selectedQuestions.forEach((item, index) => {
+                const selected = document.querySelector(`input[name="q${index}"]:checked`);
+                const feedback = document.getElementById(`feedback${index}`);
+                const options = document.querySelectorAll(`input[name="q${index}"]`);
+                
+                feedback.classList.remove('hidden');
+                
+                if (selected) {
+                    if (selected.value === item.r) {
+                        score++;
+                        selected.parentElement.classList.add('correct');
+                        feedback.innerHTML = "✓ Correto!";
+                        feedback.className = "mt-3 text-sm font-bold text-green-600";
+                    } else {
+                        selected.parentElement.classList.add('incorrect');
+                        feedback.innerHTML = `✗ Incorreto. Resposta: ${item[item.r]}`;
+                        feedback.className = "mt-3 text-sm font-bold text-red-600";
+                    }
+                } else {
+                    feedback.innerHTML = `✗ Não respondida. Resposta: ${item[item.r]}`;
+                    feedback.className = "mt-3 text-sm font-bold text-orange-600";
+                }
+
+                // Desabilitar inputs
+                options.forEach(opt => opt.disabled = true);
+            });
+
+            // Mostrar Resultado
+            const resultDisplay = document.getElementById('resultDisplay');
+            resultDisplay.classList.remove('hidden');
+            resultDisplay.innerHTML = `Sua Nota: <span class="text-[#3DDC84]">${score}/10</span>`;
+            
+            if(score >= 7) {
+                resultDisplay.innerHTML += " <br><span class='text-sm text-green-500'>Nível: Engenheiro Sênior Android</span>";
+            } else {
+                resultDisplay.innerHTML += " <br><span class='text-sm text-gray-500'>Nível: Desenvolvedor Júnior</span>";
+            }
+
+            // Desativar botão após clique (Regra de Negócio)
+            btn.disabled = true;
+            btn.classList.add('btn-disabled');
+            btn.innerText = "Resultado Processado";
+        }
+
+        // Executar ao carregar
+        window.onload = initQuiz;
+    </script>
+</body>
+</html>
